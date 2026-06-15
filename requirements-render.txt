@@ -1,0 +1,8 @@
+# Optional extra: headless rendering for JavaScript-heavy / client-side-rendered
+# (SPA) sites. The base tool runs without this; install it only if you need to
+# read sites that build their content in the browser.
+#
+#   pip install -r requirements-render.txt
+#   playwright install chromium      # downloads the browser binary (one-time)
+#
+playwright>=1.44

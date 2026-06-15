@@ -1,0 +1,29 @@
+[
+  {
+    "url": "https://www.example-hvac-services.com",
+    "expected_fund_names": [
+      "Huron Capital",
+      "Soundcore Capital Partners",
+      "Blue Point Capital Partners"
+    ],
+    "note": "Multi-location B2B field-services / facilities company. Expected buyers are LMM buy-and-build services investors."
+  },
+  {
+    "url": "https://www.example-vertical-saas.com",
+    "expected_fund_names": [
+      "Mainsail Partners",
+      "Frontier Growth"
+    ],
+    "note": "Bootstrapped B2B vertical SaaS. Expected buyers are software-focused growth investors (EBITDA-null funds)."
+  },
+  {
+    "url": "https://www.example-specialty-manufacturer.com",
+    "expected_fund_names": [
+      "Tecum Capital",
+      "Tonka Bay Equity Partners",
+      "Blue Point Capital Partners",
+      "Brookside Equity Partners"
+    ],
+    "note": "Niche specialty manufacturer, founder-owned. Expected buyers are LMM manufacturing investors."
+  }
+]
